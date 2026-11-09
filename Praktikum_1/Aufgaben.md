@@ -1,5 +1,6 @@
 # Aufgaben Praktikum 1 - Python
 
+
 ## Aufgabe 1 - Ordner anlegen und klonen
 - Öffne das Terminal mit <kbd>Strg</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd>. 
 - Du solltest nun eine Prompt sehen die sich so zusammensetzt: `Nutzername` `@` `Computername` `:` `Ordner/Verzeichnis` `$`. 
@@ -78,15 +79,6 @@ $x_1,_2 = \frac{-b \ \pm \ \sqrt{b^2 - 4ac} }{2a}$
 - Gib nun über die print()-Funktion "Kopf" aus wenn die Zahl gerade ist und "Zahl" wenn sie ungerade ist.
 
 ## Aufgabe 8 - Definition mathematische Funktion
-<!-- $$ 
-v = \left\{
-\begin{array}{l}
-100, \qquad \qquad t < 0\\
-100-5t, \qquad 0 \leq t < 20\\
-0, \qquad \qquad \quad sonst.
-\end{array}
-\right.
-$$ -->
 Lege eine Datei an. `aufgabe_funk.py`
 
 Mithilfe einer mathematischen Funktion sollen die Messwerte eines Temperatursensors abgebildet werden, um eine Heizungsanlage zu regeln. 
