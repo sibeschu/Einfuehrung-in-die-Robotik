@@ -8,14 +8,15 @@ In den einzelnen Unterordnern findet ihr die entsprechenden Dokumentationen und 
 ```bash
 Einfuehrung-in-die-Robotik
 ├── Praktikum_1
-│   └── Aufgaben.md
-│   └── README.md
+│   ├── Aufgaben.md
+│   └── README.md
 ├── Praktikum_2
-│   └── README.md
+│   ├── Aufgaben.md
+│   └── README.md
 ├── Praktikum_3
-│   └── README.md
+│   └── README.md
 ├── Praktikum_4
-│   └── README.md
+│   └── README.md
 └── README.md
 ```
 
