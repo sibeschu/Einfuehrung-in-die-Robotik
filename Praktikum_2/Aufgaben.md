@@ -66,7 +66,7 @@ Tipp: Match-case Anweisung
 - Schreibe eine Funktion die einen Checkout darstellt
 - Sie soll die Liste "Einkaufswagen" als Argument bekommen und die Liste Lagerbestand prüfen ob genug Schrauben vorhanden sind
 - Die Funktion addiert dann die Preise aus der Einkaufswagenliste zusammen
-- Es wird eine Ausgabe gemacht, die über die die Kunden über die Kosten informiert
+- Es wird eine Ausgabe gemacht, die die Kunden über die Kosten informiert
 - Als nächstes wird auf einen Input gewartet, der das gezahlte Geld widerspiegelt
 - Die Funktion errechnet die Differenz des gezahlten Geldes und der Gesamtsumme des Warenkorbs und gibt je nach Ergebnis die höhe des Wechselgeldes oder eine neue Prompt mit dem zu zahlenden Geld aus
 - Ergänze das Programm außerdem um eine Variable, die die Kasse widerspiegelt. (Bei einem Kauf wird das Geld zu der Kasse addiert)
