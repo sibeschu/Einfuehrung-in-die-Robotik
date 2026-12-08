@@ -1,4 +1,7 @@
 # Aufgaben Praktikum 2 - Python
+## Einleitung
+Du bist Softwaredeveloper für einen Laden der Schrauben verkauft. Es ist eine Software für den Computer im Laden gefordert, die das Personal bei dem Verkauf und der Lagerung der Schrauben unterstützt. Diese Software baust du im folgenden Schritt für Schritt auf.
+
 Speichere deine Antworten als Datei/Dateien nachvollziehbar im Praktikumsordner.
 Versuche eigene Lösungen zu entwickeln und online zu recherchieren. (auf Englisch gibt es mehr Suchergebnisse)
 
