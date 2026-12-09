@@ -354,9 +354,10 @@ ros2 bag play subset
 
 ## Zusatz - Turtlebot3 und Gazebo (frewillig)
 
-[Hier](https://docs.robotis.com/docs/systems/turtlebot3/simulation/gazebo_simulation) ist die Dokumentation für den Turtlebot3 (der Roboter, der auch im Labor zu sehen ist). 
-Gazebo ist ein ROS2-Programm um, ähnlich wie Turtlesim, Roboter zu simulieren.
+Diese Aufgabe ist noch nicht sehr unausgereift. Bei Fragen melde dich gerne.
 
 - Arbeite dich selbstständig in Gazebo und Turtlebot3 ein und probiere die Simulation auszuführen. (Der Turtlebot lässt sich ähnlich steuern wie die Turtlesim, da dieser auch /cmd_vel-Topics nutzt.)
-- die nötigen Pakete sollten auf dem Rechner installiert sein
-- bei Fragen melde dich gerne
+
+Du kannst die Vorlesung der Masterstudenten im Ordner "Zusatz" verwenden (ab Folie Gazebo). [Hier](https://docs.robotis.com/docs/systems/turtlebot3/simulation/gazebo_simulation?ros=jazzy) findest du außerdem die offizielle Dokumentation für den Turtlebot3 und Gazebo (der Roboter, der auch im Labor zu sehen ist). 
+Gazebo ist ein ROS2-Programm um, ähnlich wie Turtlesim, Roboter zu simulieren.
+- die nötigen ROS2-Pakete sollten auf dem Rechner installiert sein
